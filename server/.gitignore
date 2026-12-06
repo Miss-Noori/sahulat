@@ -1,0 +1,8 @@
+node_modules/
+.env
+uploads/
+node_modules/
+**/node_modules/
+.env
+**/.env
+dist/
